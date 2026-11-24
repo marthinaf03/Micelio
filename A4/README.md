@@ -37,6 +37,6 @@ The design responds to issues observed during the iNaturalist evaluation, partic
 **Figma** was used to create the medium-fidelity screens and connect them into an interactive prototype.
 
 ## Interactive prototype
-[Open the Micelio interactive prototype](https://www.figma.com/proto/vF9tarsFV583e5xr2tBc4b/Micelio---A4-Medium-Fidelity-Prototype?node-id=1-5)
+[Open the Micelio interactive prototype](https://www.figma.com/proto/vF9tarsFV583e5xr2tBc4b/Micelio-%E2%80%93-A4-Medium-Fidelity-Prototype?node-id=0-1&t=gdBR6rZ2UsAYUb4B-1)
 
 
