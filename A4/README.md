@@ -39,4 +39,4 @@ The design responds to issues observed during the iNaturalist evaluation, partic
 ## Interactive prototype
 [Open the Micelio interactive prototype](https://www.figma.com/proto/vF9tarsFV583e5xr2tBc4b/Micelio---A4-Medium-Fidelity-Prototype?node-id=1-5)
 
-Before submission, make sure the Figma sharing settings allow anyone with the link to view the prototype.
+
