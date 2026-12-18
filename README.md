@@ -3,148 +3,98 @@
 
 **Human Computer Interaction · A.Y. 2026/2027**  
 **Theme 2 · Environmental Sustainability**  
-**Project by Martina Fava**
+**Individual project by Martina Fava**
 
 ---
 
-## 1. Project Overview
+## Project overview
 
-Micelio is a project focused on amateur foraging of wild mushrooms and plants. It explores how people learn to recognise wild species, decide what to pick or leave behind, verify what they find, and develop a more responsible relationship with nature.
+Micelio explores how people learn to recognise wild mushrooms and plants, decide what to pick or leave behind, and develop a more responsible relationship with nature. It addresses the loss of traditional foraging knowledge and the difficulty beginners face when trying to learn from reliable sources.
 
-The project addresses the loss of traditional foraging knowledge and the difficulties beginners face when trying to learn from reliable sources.
+**Value proposition:** *Learn to forage from those who have always done it.*
 
-**Micelio's value proposition is:**
+## The problem
 
-> Learn to forage from those who have always done it.
+Beginners interested in foraging may lack access to an experienced person who can teach them. They may turn to recognition apps and online communities, where information can be incomplete or inconsistent. Other challenges include limited access to expert guidance, difficulty distinguishing similar species, and insufficient awareness of responsible harvesting practices.
 
-## 2. The Problem
+## The solution
 
-Beginners who want to forage mushrooms and wild plants often have nobody to learn from. Traditional knowledge was commonly passed down within families, but today people increasingly rely on recognition apps and online communities, whose answers may be inconsistent or unreliable.
+Micelio is a learning-oriented concept that connects beginners with experienced foragers and mycologists, both remotely and through guided field experiences. It prioritises human guidance, clear learning steps, responsible harvesting and explicit safety communication.
 
-Other challenges include:
+Micelio is an educational prototype. It does **not** identify mushrooms reliably, certify edibility, or replace a qualified mycologist or official inspection service. Never eat a wild mushroom based on this prototype or an online identification alone.
 
-- Limited access to experienced foragers and mycologists.
-- Difficulty distinguishing edible species from similar or potentially toxic ones.
-- Limited availability of public mycological inspection services.
-- Lack of awareness of responsible harvesting practices and environmental protection.
+## Main user tasks
 
-Learning how to forage safely is connected to protecting woodland biodiversity and preserving traditional knowledge.
+1. **Simple — Ask an expert:** resolve a doubt about a mushroom found in the woods before deciding what to do.
+2. **Moderate — Check a harvest:** request an expert check before considering cooking a harvest.
+3. **Complex — Learn with a mentor:** learn to recognise a new species with an experienced person, initially together and eventually more independently.
 
-## 3. Our Solution
+## Design process
 
-Micelio aims to connect beginners with experienced foragers and mycologists, both in the field and remotely.
+- **A1 — Needfinding:** interviews explored foraging experience, beginner barriers, trust, safety and environmental responsibility. The findings were synthesised into user needs and design opportunities.
+- **A2 — Storyboard and low-fidelity prototypes:** the project developed three user tasks, a storyboard and smartphone and desktop/tablet paper-prototype alternatives. The desktop/tablet direction was selected for the complex learning journey.
+- **A3 — Heuristic evaluation:** an individual evaluation of the iNaturalist iOS application using Nielsen’s ten usability heuristics. The findings informed design considerations for Micelio; A3 evaluates iNaturalist, not Micelio.
+- **A4 — Medium-fidelity prototype:** the learning journey was designed and connected in Figma, including species learning and mentor-request screens.
+- **A5 — High-fidelity prototype and usability testing:** the front-end prototype was implemented with React and Vite, then evaluated with four participants. The A5 folder contains the protocol, anonymised questionnaires and observation sheets, report and permitted test photographs.
 
-The concept focuses on learning through human guidance rather than relying exclusively on automated identification tools.
+## Try the prototypes
 
-Key principles include:
+- **Live high-fidelity prototype (Vercel):** https://micelio-ruddy.vercel.app/
+- **Medium-fidelity interactive prototype (Figma):** https://www.figma.com/proto/vF9tarsFV583e5xr2tBc4b/Micelio---A4-Medium-Fidelity-Prototype?node-id=1-5
+- **Source code:** https://github.com/marthinaf03/Micelio
+- **Final HCI report:** `A5/03 - Final Report/Final Report.pdf`
 
-- **Expert guidance:** connecting beginners with experienced people who can share practical knowledge.
-- **Reliable information:** making the degree of certainty behind expert answers explicit.
-- **Safety first:** directing users towards an in-person mycological check whenever there is uncertainty.
-- **Environmental responsibility:** encouraging respectful harvesting and protecting biodiversity.
-- **Privacy:** never revealing sensitive foraging locations or personal harvesting spots.
+The Vercel deployment is a front-end demonstration. Selected interactions use browser LocalStorage; there is no production backend, real mentor messaging, live booking service or shared server-side account data.
 
-Micelio is designed to support learning and responsible decisions, not to replace professional identification or guarantee mushroom edibility.
-
-## 4. Target Users
-
-The project considers different types of foragers:
-
-- **Beginners:** people interested in foraging but without access to someone who can teach them.
-- **Amateur foragers:** people with some experience who need guidance when identifying unfamiliar species.
-- **Experienced foragers and mycologists:** knowledgeable people who can share expertise and support safer practices.
-
-The research particularly considers the barriers faced by beginners who want to learn but lack trusted guidance.
-
-## 5. Main User Tasks
-
-The project identifies three main user tasks:
-
-1. **Simple task:** resolve a doubt about a mushroom found in the woods before picking it.
-2. **Moderate task:** have the day's harvest checked by an expert or mycologist before cooking it.
-3. **Complex task:** learn to recognise and pick a new species with an expert's guidance, from the first outing together to picking independently.
-
-The complex task is the focus of the interactive prototype developed in Assignment 4.
-
-## 6. Design Process
-
-The project was developed through four main assignments.
-
-### A1 — Needfinding
-
-Research into amateur foraging, traditional knowledge, safety and environmental sustainability. Interviews explored different experiences, motivations and barriers related to learning how to forage.
-
-### A2 — Storyboard & Paper Prototypes
-
-Development of the user story, three main user tasks, storyboard and alternative interface prototypes.
-
-**Prototype 2 — Desktop / Tablet Web App** was selected for further development because the complex learning task benefits from a larger screen for studying species, comparing characteristics and accessing remote learning sessions.
-
-### A3 — Heuristic Evaluation
-
-An individual expert evaluation of the iNaturalist iOS application using Nielsen's ten usability heuristics.
-
-The evaluation identified usability issues related to navigation, information hierarchy, identification feedback, contextual help and the clarity of observation statuses.
-
-The findings informed design decisions for Micelio, particularly the use of clearer labels, structured information and explicit feedback.
-
-### A4 — Medium-Fidelity Prototype
-
-Development of an interactive medium-fidelity prototype in Figma.
-
-The prototype represents the complex learning task through five connected screens:
-
-1. **Species Learning:** exploring the characteristics of a mushroom and learning what to observe.
-2. **Mentor Profile & Request:** reviewing an expert's profile and requesting a guided learning session.
-3. **Request Confirmation:** receiving feedback after submitting the request.
-4. **Live Learning Session:** accessing the guided learning experience.
-5. **Species Unlocked:** completing the learning journey and unlocking the species.
-
-The two main screens selected for the A4 submission are Species Learning and Mentor Profile & Request.
-
-## 7. Interactive Prototype
-
-The interactive prototype was developed using Figma.
-
-[Open the Micelio interactive prototype](https://www.figma.com/proto/vF9tarsFV583e5xr2tBc4b/Micelio---A4-Medium-Fidelity-Prototype?node-id=1-5)
-
-## 8. Repository Structure
+## Repository structure
 
 ```text
 Micelio/
-│
-├── A1/
-│   ├── A1 Report.pdf
-│   ├── Board needs.png
-│   ├── Board solutions.png
-│   └── Consent/
-│
-├── A2/
-│   ├── Storyboard & Paper Prototypes.pdf
-│   ├── Prototype1 Smartphone.pdf
-│   ├── Prototype2 Desktop.pdf
-│   └── Flow diagrams/
-│
-├── A3/
-│   └── Micelio - A3 Heuristic Evaluation.pdf
-│
-├── A4/
-│   ├── 1 - Species Learning.png
-│   ├── 2 - Mentor Profile Request.png
-│   ├── A4 - Medium Fidelity.pdf
+├── A1/                         # Needfinding report and research artefacts
+├── A2/                         # Storyboard, paper prototypes and flows
+├── A3/                         # Individual heuristic evaluation of iNaturalist
+├── A4/                         # Medium-fidelity Figma screens and documentation
+├── A5/
+│   ├── 01 - Test_Protocol/     # Protocol, blank consent template, questionnaires
+│   ├── 02 - Observation Sheets/# Anonymised researcher observation sheets
+│   ├── 03 - Final Report/      # Final HCI report
+│   ├── 04 - Test Evidence/     # Permitted, non-identifying test photographs
 │   └── README.md
-│
-└── README.md
+├── public/                     # Public static assets
+├── src/                        # React application and assets
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
 ```
 
-## 9. Project Information
+**Privacy:** completed consent forms containing names or signatures, participant contact details and any non-anonymised research records must be kept outside this repository. Only blank templates and appropriately anonymised materials should be version-controlled. Check that all photographs are covered by the participants’ specific permission before sharing.
 
-**Project:** Micelio  
-**Course:** Human Computer Interaction  
-**Academic Year:** 2026/2027  
-**Theme:** Environmental Sustainability  
-**Author:** Martina Fava  
-**Design Tool:** Figma
+## Run locally
+
+Requirements: Node.js and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+To create and preview a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Project information
+
+- **Course:** Human Computer Interaction
+- **Academic year:** 2026/2027
+- **Theme:** Environmental Sustainability
+- **Project:** Micelio
+- **Author:** Martina Fava
+- **Front-end:** React, Vite, CSS
+- **Design:** Figma
 
 ---
 
