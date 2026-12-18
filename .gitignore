@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+# Keep signed consent forms and identifiable participant photos out of Git
+A5/**/SIGNED*
+A5/**/Participant_Photos_PRIVATE_NOT_FOR_PUBLIC_GITHUB/
+
+# Keep consent forms and signatures private
+A5/**/Consent*
+!A5/**/Consent Form Template.pdf
+A5/**/Consenso*
