@@ -1,4 +1,4 @@
-# Micelio — Assignment 4: Medium-Fidelity Prototype
+# Assignment 4: Medium-Fidelity Prototype
 
 Learn to forage from those who have always done it.
 
