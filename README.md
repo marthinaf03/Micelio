@@ -40,7 +40,7 @@ Micelio is an educational prototype. It does **not** identify mushrooms reliably
 ## Try the prototypes
 
 - **Live high-fidelity prototype (Vercel):** https://micelio-ruddy.vercel.app/
-- **Medium-fidelity interactive prototype (Figma):** https://www.figma.com/proto/vF9tarsFV583e5xr2tBc4b/Micelio---A4-Medium-Fidelity-Prototype?node-id=1-5
+- **Medium-fidelity interactive prototype (Figma):** https://www.figma.com/design/vF9tarsFV583e5xr2tBc4b/Micelio-%E2%80%93-A4-Medium-Fidelity-Prototype?node-id=63-2&t=dfy8Diqy49PsAS53-1
 - **Source code:** https://github.com/marthinaf03/Micelio
 - **Final HCI report:** `A5/03 - Final Report/Final Report.pdf`
 
