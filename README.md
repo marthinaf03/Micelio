@@ -9,7 +9,7 @@
 
 ## Project overview
 
-Micelio explores how people learn to recognise wild mushrooms and plants, decide what to pick or leave behind, and develop a more responsible relationship with nature. It addresses the loss of traditional foraging knowledge and the difficulty beginners face when trying to learn from reliable sources.
+Micelio explores how people learn to recognise wild mushrooms and plants, decide what to pick or leave behind, and develop a more responsible relationship with nature. It addresses the loss of traditional foraging knowledge and the difficulties beginners face when trying to learn from reliable sources.
 
 **Value proposition:** *Learn to forage from those who have always done it.*
 
@@ -33,9 +33,9 @@ Micelio is an educational prototype. It does **not** identify mushrooms reliably
 
 - **A1 — Needfinding:** interviews explored foraging experience, beginner barriers, trust, safety and environmental responsibility. The findings were synthesised into user needs and design opportunities.
 - **A2 — Storyboard and low-fidelity prototypes:** the project developed three user tasks, a storyboard and smartphone and desktop/tablet paper-prototype alternatives. The desktop/tablet direction was selected for the complex learning journey.
-- **A3 — Heuristic evaluation:** an individual evaluation of the iNaturalist iOS application using Nielsen’s ten usability heuristics. The findings informed design considerations for Micelio; A3 evaluates iNaturalist, not Micelio.
+- **A3 — Heuristic evaluation:** an individual evaluation of the iNaturalist iOS application using Nielsen’s ten usability heuristics. The findings informed design considerations for Micelio. A3 evaluates iNaturalist, not Micelio.
 - **A4 — Medium-fidelity prototype:** the learning journey was designed and connected in Figma, including species learning and mentor-request screens.
-- **A5 — High-fidelity prototype and usability testing:** the front-end prototype was implemented with React and Vite, then evaluated with four participants. The A5 folder contains the protocol, anonymised questionnaires and observation sheets, report and permitted test photographs.
+- **A5 — High-fidelity prototype and usability testing:** the front-end prototype was implemented with React and Vite, then evaluated with four participants. The A5 folder contains the test protocol, anonymised questionnaires and observation sheets, final report, and approved visual evidence from the usability sessions.
 
 ## Try the prototypes
 
@@ -56,9 +56,9 @@ Micelio/
 ├── A4/                         # Medium-fidelity Figma screens and documentation
 ├── A5/
 │   ├── 01 - Test_Protocol/     # Protocol, blank consent template, questionnaires
-│   ├── 02 - Observation Sheets/# Anonymised researcher observation sheets
+│   ├── 02 - Observation Sheets/ # Anonymised researcher observation sheets
 │   ├── 03 - Final Report/      # Final HCI report
-│   ├── 04 - Test Evidence/     # Permitted, non-identifying test photographs
+│   ├── 04 - Test Evidence/    # Approved photographs and visual evidence
 │   └── README.md
 ├── public/                     # Public static assets
 ├── src/                        # React application and assets
@@ -68,7 +68,11 @@ Micelio/
 └── vite.config.js
 ```
 
-**Privacy:** completed consent forms containing names or signatures, participant contact details and any non-anonymised research records must be kept outside this repository. Only blank templates and appropriately anonymised materials should be version-controlled. Check that all photographs are covered by the participants’ specific permission before sharing.
+## Privacy and research data
+
+Completed consent forms containing names or signatures, participant contact details and non-anonymised research records must be kept outside this repository. Only blank templates and appropriately anonymised materials should be version-controlled.
+
+Photographs and other visual evidence must only be shared when covered by the participants’ specific consent or other appropriate authorization. Participant identities in the evaluation documents are represented through anonymous codes (P01–P04).
 
 ## Run locally
 
