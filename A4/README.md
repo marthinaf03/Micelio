@@ -10,7 +10,7 @@ Learn to forage from those who have always done it.
 
 ## Complex task and screens
 
-The task is learning to recognise a new species (porcini) with a mentor.
+The task is learning to recognise a new species (porcini) with a mentor. The five-screen sequence makes the learning journey explicit, from initial species exploration to a recorded learning outcome.
 
 | Screen | Why it is needed |
 |---|---|
@@ -22,7 +22,7 @@ The task is learning to recognise a new species (porcini) with a mentor.
 
 Flow: 01 → 02 → 03 → 04 → 05 → 01.
 
-The step from 03 to 04 is a prototype shortcut that skips the wait for the mentor's reply. The screens show the Live Session path only.
+The step from 03 to 04 is a prototype shortcut that skips the wait for the mentor's reply; it does not represent a confirmed booking or a real mentor response. The screens show the Live Session path only. The Field Walk option is presented at the request stage but is not developed as a separate subsequent flow.
 
 ## Design decisions
 

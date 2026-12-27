@@ -34,7 +34,7 @@ Micelio is an educational prototype. It does **not** identify mushrooms reliably
 - **A1 — Needfinding:** interviews explored foraging experience, beginner barriers, trust, safety and environmental responsibility. The findings were synthesised into user needs and design opportunities.
 - **A2 — Storyboard and low-fidelity prototypes:** the project developed three user tasks, a storyboard and smartphone and desktop/tablet paper-prototype alternatives. The desktop/tablet direction was selected for the complex learning journey.
 - **A3 — Heuristic evaluation:** an individual evaluation of the iNaturalist iOS application using Nielsen’s ten usability heuristics. The findings informed design considerations for Micelio. A3 evaluates iNaturalist, not Micelio.
-- **A4 — Medium-fidelity prototype:** the learning journey was designed and connected in Figma, including species learning and mentor-request screens.
+- **A4 — Medium-fidelity prototype:** the complex learning journey was developed in Figma as five connected screens: Species Learning, Mentor Profile & Request, Request Confirmation, Live Session and Species Unlocked.
 - **A5 — High-fidelity prototype and usability testing:** the front-end prototype was implemented with React and Vite, then evaluated with four participants. The A5 folder contains the test protocol, anonymised questionnaires and observation sheets, final report, and approved visual evidence from the usability sessions.
 
 ## Try the prototypes
