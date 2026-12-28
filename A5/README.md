@@ -1,4 +1,4 @@
-# Assignment 5 — Usability Testing
+# Assignment 5: Usability Testing
 
 This folder contains the documentation associated with the usability evaluation of the Micelio high-fidelity prototype.
 
