@@ -55,7 +55,7 @@ Micelio/
 ├── A3/                          # Individual heuristic evaluation of iNaturalist
 ├── A4/                          # Medium-fidelity Figma screens and documentation
 ├── A5/
-│   ├── 01 - Test_Protocol/      # Protocol, blank consent template, questionnaires
+│   ├── 01 - Test Protocol/      # Protocol, blank consent template, questionnaires
 │   ├── 02 - Observation Sheets/ # Anonymised researcher observation sheets
 │   ├── 03 - Test Evidence/      # Approved photographs and visual evidence
 │   └── README.md
