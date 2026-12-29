@@ -19,7 +19,7 @@ This assignment transforms the medium-fidelity design into a high-fidelity inter
 
 This folder contains the usability test protocol, consent form template, participant questionnaires, researcher observation sheets and visual evidence from the evaluation.
 
-The final HCI report is available in `03 - Final Report/Final Report.pdf`.
+The final HCI report is available in `../Final Report/Micelio Final Report.pdf`.
 
 **Live prototype:** [Open Micelio](https://micelio-ruddy.vercel.app/)
 
