@@ -4,7 +4,7 @@ This folder contains the documentation associated with the usability evaluation 
 
 ## Contents
 
-- `01 - Test_Protocol/`: test protocol, blank consent form template and participant questionnaires.
+- `01 - Test Protocol/`: test protocol, blank consent form template and participant questionnaires.
 - `02 - Observation Sheets/`: researcher observation sheets.
 - `03 - Test Evidence/`: photographs and other visual evidence from the usability sessions, subject to the applicable consent and privacy requirements.
 
