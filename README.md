@@ -21,7 +21,7 @@ Beginners interested in foraging may lack access to an experienced person who ca
 
 Micelio is a learning-oriented concept that connects beginners with experienced foragers and mycologists, both remotely and through guided field experiences. It prioritises human guidance, clear learning steps, responsible harvesting and explicit safety communication.
 
-Micelio is an educational prototype. It does **not** identify mushrooms reliably, certify edibility, or replace a qualified mycologist or official inspection service. Never eat a wild mushroom based on this prototype or an online identification alone.
+Micelio is an educational prototype. It **does not** identify mushrooms reliably, certify edibility, or replace a qualified mycologist or official inspection service. Never eat a wild mushroom based on this prototype or an online identification alone.
 
 ## Main user tasks
 
@@ -34,8 +34,8 @@ Micelio is an educational prototype. It does **not** identify mushrooms reliably
 - **A1 — Needfinding:** interviews explored foraging experience, beginner barriers, trust, safety and environmental responsibility. The findings were synthesised into user needs and design opportunities.
 - **A2 — Storyboard and low-fidelity prototypes:** the project developed three user tasks, a storyboard and smartphone and desktop/tablet paper-prototype alternatives. The desktop/tablet direction was selected for the complex learning journey.
 - **A3 — Heuristic evaluation:** an individual evaluation of the iNaturalist iOS application using Nielsen’s ten usability heuristics. The findings informed design considerations for Micelio. A3 evaluates iNaturalist, not Micelio.
-- **A4 — Medium-fidelity prototype:** the complex learning journey was developed in Figma as five connected screens: Species Learning, Mentor Profile & Request, Request Confirmation, Live Session and Species Unlocked.
-- **A5 — High-fidelity prototype and usability testing:** the front-end prototype was implemented with React and Vite, then evaluated with four participants. The A5 folder contains the test protocol, blank consent form template, anonymised questionnaires and observation sheets, and approved visual evidence from the usability sessions.
+- **A4 — Medium-fidelity prototype:** the complex learning journey was developed in Figma as five connected screens: Species Learning, Mentor Profile & Request, Request Confirmation, Live Session and Species Unlocked. The PDF deliverable presents the two selected screens required by the assignment, while the complete five-screen interactive flow remains available in Figma.
+- **A5 — High-fidelity prototype and usability testing:** the front-end prototype was implemented with React and Vite, then evaluated with four participants. The A5 folder contains the test protocol, blank consent form template, anonymised questionnaires and observation sheets, and visual evidence from the usability sessions.
 
 ## Try the prototypes
 
@@ -53,7 +53,7 @@ Micelio/
 ├── A1/                          # Needfinding report and research artefacts
 ├── A2/                          # Storyboard, paper prototypes and flows
 ├── A3/                          # Individual heuristic evaluation of iNaturalist
-├── A4/                          # Medium-fidelity Figma screens and documentation
+├── A4/                          # Medium-fidelity prototype and documentation
 ├── A5/
 │   ├── 01 - Test Protocol/      # Protocol, blank consent template, questionnaires
 │   ├── 02 - Observation Sheets/ # Anonymised researcher observation sheets
