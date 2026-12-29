@@ -35,14 +35,14 @@ Micelio is an educational prototype. It does **not** identify mushrooms reliably
 - **A2 — Storyboard and low-fidelity prototypes:** the project developed three user tasks, a storyboard and smartphone and desktop/tablet paper-prototype alternatives. The desktop/tablet direction was selected for the complex learning journey.
 - **A3 — Heuristic evaluation:** an individual evaluation of the iNaturalist iOS application using Nielsen’s ten usability heuristics. The findings informed design considerations for Micelio. A3 evaluates iNaturalist, not Micelio.
 - **A4 — Medium-fidelity prototype:** the complex learning journey was developed in Figma as five connected screens: Species Learning, Mentor Profile & Request, Request Confirmation, Live Session and Species Unlocked.
-- **A5 — High-fidelity prototype and usability testing:** the front-end prototype was implemented with React and Vite, then evaluated with four participants. The A5 folder contains the test protocol, anonymised questionnaires and observation sheets, final report, and approved visual evidence from the usability sessions.
+- **A5 — High-fidelity prototype and usability testing:** the front-end prototype was implemented with React and Vite, then evaluated with four participants. The A5 folder contains the test protocol, blank consent form template, anonymised questionnaires and observation sheets, and approved visual evidence from the usability sessions.
 
 ## Try the prototypes
 
 - **Live high-fidelity prototype (Vercel):** https://micelio-ruddy.vercel.app/
 - **Medium-fidelity interactive prototype (Figma):** https://www.figma.com/design/vF9tarsFV583e5xr2tBc4b/Micelio-%E2%80%93-A4-Medium-Fidelity-Prototype?node-id=63-2&t=dfy8Diqy49PsAS53-1
 - **Source code:** https://github.com/marthinaf03/Micelio
-- **Final HCI report:** `A5/03 - Final Report/Final Report.pdf`
+- **Final HCI report:** [View the final report](Final%20Report/Micelio%20Final%20Report.pdf)
 
 The Vercel deployment is a front-end demonstration. Selected interactions use browser LocalStorage; there is no production backend, real mentor messaging, live booking service or shared server-side account data.
 
@@ -50,22 +50,24 @@ The Vercel deployment is a front-end demonstration. Selected interactions use br
 
 ```text
 Micelio/
-├── A1/                         # Needfinding report and research artefacts
-├── A2/                         # Storyboard, paper prototypes and flows
-├── A3/                         # Individual heuristic evaluation of iNaturalist
-├── A4/                         # Medium-fidelity Figma screens and documentation
+├── A1/                          # Needfinding report and research artefacts
+├── A2/                          # Storyboard, paper prototypes and flows
+├── A3/                          # Individual heuristic evaluation of iNaturalist
+├── A4/                          # Medium-fidelity Figma screens and documentation
 ├── A5/
-│   ├── 01 - Test_Protocol/     # Protocol, blank consent template, questionnaires
+│   ├── 01 - Test_Protocol/      # Protocol, blank consent template, questionnaires
 │   ├── 02 - Observation Sheets/ # Anonymised researcher observation sheets
-│   ├── 03 - Final Report/      # Final HCI report
-│   ├── 04 - Test Evidence/    # Approved photographs and visual evidence
+│   ├── 03 - Test Evidence/      # Approved photographs and visual evidence
 │   └── README.md
-├── public/                     # Public static assets
-├── src/                        # React application and assets
+├── Final Report/
+│   └── Micelio Final Report.pdf
+├── public/                      # Public static assets
+├── src/                         # React application and assets
 ├── index.html
 ├── package.json
 ├── package-lock.json
-└── vite.config.js
+├── vite.config.js
+└── README.md
 ```
 
 ## Privacy and research data
