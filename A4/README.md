@@ -1,35 +1,32 @@
 # Assignment 4: Medium-Fidelity Prototype
 
-Learn to forage from those who have always done it.
+**Project:** Micelio  
+*Learn to forage from those who have always done it.*
 
 ## Selected paper prototype
 
-**Prototype 2 (desktop/tablet web app)** from Assignment 2. The complex task asks users to read species information, check safety guidance, assess a mentor and fill in a request. A larger screen presents these without compressing them.
+**Prototype 2 (desktop/tablet web app)** from Assignment 2 was selected. The complex task focuses on exploring information about a mushroom species and sending a learning request to an experienced mentor. The desktop/tablet layout was preferred because it can present species guidance, safety information, mentor details and request options without compressing the content.
 
 **Features moved from Prototype 1:** none.
 
-## Complex task and screens
+## Complex task and selected screens
 
-The task is learning to recognise a new species (porcini) with a mentor. The five-screen sequence makes the learning journey explicit, from initial species exploration to a recorded learning outcome.
+**Task:** Explore the porcini guide, review the relevant identification and safety information, choose an experienced mentor and submit a request for a learning activity.
 
-| Screen | Why it is needed |
-|---|---|
-| 01 Species Learning | Introduces the species, what to observe and the safety warning, then leads to a mentor |
-| 02 Mentor Profile & Request | Lets the user assess the mentor, choose Live Session or Field Walk and send a request |
-| 03 Request Confirmation | Shows that the request is awaiting confirmation and is not a booking |
-| 04 Live Session | Supports the guided learning with goals and notes |
-| 05 Species Unlocked | Closes the task and records the species in the learning path |
+The PDF contains the two selected medium-fidelity screens needed to represent this task:
 
-Flow: 01 → 02 → 03 → 04 → 05 → 01.
+1. **Species Learning:** introduces porcini (*Boletus edulis*), explains the main features to observe, provides comparison guidance and displays a clear safety warning. The primary action leads to the mentor-selection step.
+2. **Mentor Profile & Request:** presents the mentor's experience and learning approach, lets the user choose between a Live Session and a Field Walk, enter a preferred date and optional learning goals, and submit the request. It clarifies that sending a request does not book or confirm a session.
 
-The step from 03 to 04 is a prototype shortcut that skips the wait for the mentor's reply; it does not represent a confirmed booking or a real mentor response. The screens show the Live Session path only. The Field Walk option is presented at the request stage but is not developed as a separate subsequent flow.
+The interactive Figma prototype extends this core two-screen task with the subsequent request-confirmation, live-session and learning-path states. These additional states are retained in the interactive flow but are not included in the two-screen PDF deliverable.
 
 ## Design decisions
 
-- Grayscale, including photographs.
-- A four-step bar shows where the user is in the journey.
-- Plain explanations next to technical terms.
-- Text labels on all main actions.
+- Grayscale interface, including photographs, in line with the medium-fidelity requirement.
+- A four-step progress indicator communicates the user's position in the wider learning journey.
+- Plain-language explanations accompany species and learning information.
+- Main actions are clearly labelled.
+- Safety guidance is visible and avoids presenting the prototype as a tool that can certify whether a mushroom is safe to eat.
 
 ## Tool
 
@@ -37,4 +34,4 @@ Figma.
 
 ## Interactive prototype
 
-[Open the prototype](https://www.figma.com/proto/vF9tarsFV583e5xr2tBc4b/Micelio---A4-Medium-Fidelity-Prototype?page-id=63%3A2&node-id=63-3&starting-point-node-id=63-3)
+[Open the publicly accessible Figma prototype](https://www.figma.com/proto/vF9tarsFV583e5xr2tBc4b/Micelio---A4-Medium-Fidelity-Prototype?page-id=63%3A2&node-id=63-3&starting-point-node-id=63-3)
